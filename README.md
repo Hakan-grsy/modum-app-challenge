@@ -4,33 +4,30 @@ Bu proje, Yerelde Uygulama Geliştirme Challenge'ı kapsamında React Native ve 
 
 ## 🎥 Uygulama Demo Videosu
 Uygulamanın çalışır haldeki kısa demo videosunu aşağıdan izleyebilirsiniz:
-👉 [Uygulama Demo Videosu İçin Tıklayın] https://youtube.com/shorts/713_GW78vsQ
+👉 [Uygulama Demo Videosu İçin Tıklayın](https://youtube.com/shorts/713_GW78vsQ)
 
-## 📦 APK Dosyası ve Test Talimatları (ÖNEMLİ!)
-Proje klasöründeki `apk` dizininde uygulamanın `app-debug.apk` dosyası bulunmaktadır. **Lütfen dikkat:** Bu bir "Geliştirici Sürümü" (Development Build) olduğu için doğrudan açıldığında çalışmayacaktır. 
+## 🚀 Projeyi Çalıştırma (Kurulum)
+Projeyi bilgisayarınızda çalıştırmak için sırasıyla şu adımları izleyin:
 
-APK'yı telefonunuzda test etmek için şu adımları izlemelisiniz:
-1. Telefonunuzun ve bilgisayarınızın **aynı Wi-Fi ağına** bağlı olduğundan emin olun.
-2. Bilgisayarınızda terminali açıp proje dizininde şu komutu çalıştırarak sunucuyu başlatın:
-    ```bash
-    npx expo start
-    ```
-3. Sunucu çalıştıktan sonra telefonunuza kurduğunuz APK'yı açın. Uygulama, bilgisayarınızdaki yerel sunucuya bağlanarak sorunsuz çalışacaktır.
-
-## 🚀 Bilgisayarda Nasıl Çalıştıracağım? (Kaynak Kod Kurulumu)
-Projeyi tamamen kendi bilgisayarınızda derleyip çalıştırmak isterseniz aşağıdaki adımları izleyebilirsiniz:
-
-1. Projeyi bilgisayarınıza klonlayın:
+1. Projeyi bilgisayarınıza klonlayın ve klasöre girip paketleri yükleyin:
     ```
     git clone https://github.com/Hakan-grsy/modum-app-challenge
-    ```
-2. İndirilen proje dizinine girin ve gerekli paketleri yükleyin:
-    ```
-    cd <INDIRILEN_KLASOR_ADI>
+    cd modum-app-challenge
     npm install
     ```
-3. Uygulamayı başlatın:
+2. Geliştirme sunucusunu (Metro) başlatın:
     ```
     npx expo start
     ```
-4. Sunucu (Expo) çalıştıktan sonra, `apk` klasöründeki APK dosyasını telefonunuza veya Android emülatörünüze kurup açarak uygulamayı test edebilirsiniz.
+
+## 📱 Nasıl Test Edilir?
+Sunucu çalıştıktan sonra uygulamayı iki farklı şekilde test edebilirsiniz:
+
+**Seçenek 1: APK İle Test (Önerilen)**
+* GitHub sayfasının sağ tarafındaki **Releases** bölümünden `app-debug.apk` dosyasını indirip telefonunuza kurun.
+* Telefonunuzun bilgisayarla **aynı Wi-Fi ağına** bağlı olduğundan emin olun.
+* APK'yı açtığınızda uygulama bilgisayarınızdaki yerel sunucuya sorunsuz şekilde bağlanacaktır.
+
+**Seçenek 2: Expo Go İle Test**
+* Terminalde sunucu başladıktan sonra beliren QR kodu telefonunuzdaki "Expo Go" uygulamasıyla okutarak veya doğrudan bilgisayarınızdaki Android Studio emülatörü ile (terminalde 'a' tuşuna basarak) test edebilirsiniz.
+
